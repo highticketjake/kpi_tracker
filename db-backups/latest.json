@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-11-23T17:36:18.975Z",
+  "exported_at": "2026-11-30T18:37:45.427Z",
   "tables": {
     "markets": [
       {
@@ -3786,6 +3786,28 @@
         "no_gos": 1
       },
       {
+        "id": "0c6c2835-e706-4733-9b76-9aed7b7419f5",
+        "rep_id": "058bc783-b70f-4223-9161-97222d937215",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f",
+        "entry_date": "2026-11-24",
+        "doors_knocked": 141,
+        "convos_had": 42,
+        "sets_set": 3,
+        "appts_ran": 0,
+        "appts_closed": 0,
+        "cads": 1,
+        "closes": 0,
+        "revenue": 0,
+        "self_gen_sets": 0,
+        "self_gen_closes": 0,
+        "notes": "",
+        "created_by": "eaf29abb-3143-407e-b2b0-d0129208e7ce",
+        "updated_at": "2026-11-25T04:29:51.156465+00:00",
+        "credit_fails": 0,
+        "cancels": 1,
+        "no_gos": 0
+      },
+      {
         "id": "0c7d987c-fb94-4794-932a-9e57fa2d9f16",
         "rep_id": "e3c562a0-0b59-4e22-ab67-70f492a30e00",
         "market_id": "c5a9bde9-311f-467b-a700-786c6eed4199",
@@ -6006,6 +6028,28 @@
         "credit_fails": 0,
         "cancels": 0,
         "no_gos": 0
+      },
+      {
+        "id": "1a44cdb5-f6e0-47bc-afe9-86da7420895d",
+        "rep_id": "f92df1b8-8bd4-467b-8007-f88aeb15afb3",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f",
+        "entry_date": "2026-11-23",
+        "doors_knocked": 6,
+        "convos_had": 0,
+        "sets_set": 0,
+        "appts_ran": 2,
+        "appts_closed": 0,
+        "cads": 0,
+        "closes": 0,
+        "revenue": 0,
+        "self_gen_sets": 2,
+        "self_gen_closes": 0,
+        "notes": "",
+        "created_by": "eaf29abb-3143-407e-b2b0-d0129208e7ce",
+        "updated_at": "2026-11-24T04:26:23.128268+00:00",
+        "credit_fails": 0,
+        "cancels": 1,
+        "no_gos": 2
       },
       {
         "id": "1a45079b-6a23-49bc-a167-c5a20d3ba396",
@@ -9770,6 +9814,28 @@
         "no_gos": 0
       },
       {
+        "id": "30551005-9f07-47e9-b697-6b58d7905d76",
+        "rep_id": "f259ef26-eb54-4a41-9db1-2d3bef29646a",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f",
+        "entry_date": "2026-11-23",
+        "doors_knocked": 201,
+        "convos_had": 53,
+        "sets_set": 4,
+        "appts_ran": 0,
+        "appts_closed": 0,
+        "cads": 1,
+        "closes": 0,
+        "revenue": 0,
+        "self_gen_sets": 0,
+        "self_gen_closes": 0,
+        "notes": "",
+        "created_by": "eaf29abb-3143-407e-b2b0-d0129208e7ce",
+        "updated_at": "2026-11-24T04:26:10.359881+00:00",
+        "credit_fails": 0,
+        "cancels": 1,
+        "no_gos": 0
+      },
+      {
         "id": "3068b88a-6f2d-4571-a525-a3942c811df2",
         "rep_id": "3b546da6-d1eb-4ab2-b5b5-bdf0913a3c09",
         "market_id": "2ae2b967-22c5-4614-891e-69353f54363f",
@@ -9965,6 +10031,28 @@
         "updated_at": "2026-07-10T16:18:29.55379+00:00",
         "credit_fails": 0,
         "cancels": 0,
+        "no_gos": 0
+      },
+      {
+        "id": "31a8bacf-1061-4ff5-9304-78220ce82abd",
+        "rep_id": "b748bb13-d855-4c90-9fe7-81c3a3775f21",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f",
+        "entry_date": "2026-11-23",
+        "doors_knocked": 174,
+        "convos_had": 58,
+        "sets_set": 0,
+        "appts_ran": 0,
+        "appts_closed": 0,
+        "cads": 1,
+        "closes": 0,
+        "revenue": 0,
+        "self_gen_sets": 3,
+        "self_gen_closes": 0,
+        "notes": "",
+        "created_by": "eaf29abb-3143-407e-b2b0-d0129208e7ce",
+        "updated_at": "2026-11-24T04:26:23.347383+00:00",
+        "credit_fails": 0,
+        "cancels": 1,
         "no_gos": 0
       },
       {
@@ -10515,6 +10603,28 @@
         "updated_at": "2026-08-20T18:06:07.141779+00:00",
         "credit_fails": 0,
         "cancels": 1,
+        "no_gos": 0
+      },
+      {
+        "id": "3553b0c2-5383-4d00-9fea-c6ad87db907a",
+        "rep_id": "c60edbcc-e95e-4bd1-b445-5c3374d3ee66",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f",
+        "entry_date": "2026-11-23",
+        "doors_knocked": 114,
+        "convos_had": 42,
+        "sets_set": 2,
+        "appts_ran": 0,
+        "appts_closed": 0,
+        "cads": 0,
+        "closes": 0,
+        "revenue": 0,
+        "self_gen_sets": 0,
+        "self_gen_closes": 0,
+        "notes": "",
+        "created_by": "eaf29abb-3143-407e-b2b0-d0129208e7ce",
+        "updated_at": "2026-11-24T04:26:10.030328+00:00",
+        "credit_fails": 0,
+        "cancels": 3,
         "no_gos": 0
       },
       {
@@ -11923,6 +12033,28 @@
         "updated_at": "2026-07-27T01:00:11.497268+00:00",
         "credit_fails": 0,
         "cancels": 0,
+        "no_gos": 0
+      },
+      {
+        "id": "3d4a48b4-e240-4472-841c-ad749f3d1156",
+        "rep_id": "05743aee-fbfc-4c4c-9b50-280c370aa2f9",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f",
+        "entry_date": "2026-11-23",
+        "doors_knocked": 91,
+        "convos_had": 32,
+        "sets_set": 0,
+        "appts_ran": 0,
+        "appts_closed": 0,
+        "cads": 2,
+        "closes": 0,
+        "revenue": 0,
+        "self_gen_sets": 3,
+        "self_gen_closes": 0,
+        "notes": "",
+        "created_by": "eaf29abb-3143-407e-b2b0-d0129208e7ce",
+        "updated_at": "2026-11-24T04:26:38.945378+00:00",
+        "credit_fails": 0,
+        "cancels": 6,
         "no_gos": 0
       },
       {
@@ -19934,6 +20066,28 @@
         "no_gos": 0
       },
       {
+        "id": "6a69d080-eb8b-42df-a36f-46587b7505b3",
+        "rep_id": "b748bb13-d855-4c90-9fe7-81c3a3775f21",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f",
+        "entry_date": "2026-11-24",
+        "doors_knocked": 63,
+        "convos_had": 26,
+        "sets_set": 0,
+        "appts_ran": 1,
+        "appts_closed": 0,
+        "cads": 1,
+        "closes": 0,
+        "revenue": 0,
+        "self_gen_sets": 3,
+        "self_gen_closes": 0,
+        "notes": "",
+        "created_by": "eaf29abb-3143-407e-b2b0-d0129208e7ce",
+        "updated_at": "2026-11-25T04:30:45.222288+00:00",
+        "credit_fails": 0,
+        "cancels": 3,
+        "no_gos": 1
+      },
+      {
         "id": "6abdc486-b3cf-4041-b87f-bba403009a3a",
         "rep_id": "05743aee-fbfc-4c4c-9b50-280c370aa2f9",
         "market_id": "2ae2b967-22c5-4614-891e-69353f54363f",
@@ -24268,6 +24422,28 @@
         "no_gos": 0
       },
       {
+        "id": "82dc379d-5e16-4568-8fb2-f806cb91b419",
+        "rep_id": "058bc783-b70f-4223-9161-97222d937215",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f",
+        "entry_date": "2026-11-25",
+        "doors_knocked": 0,
+        "convos_had": 0,
+        "sets_set": 0,
+        "appts_ran": 0,
+        "appts_closed": 0,
+        "cads": 0,
+        "closes": 0,
+        "revenue": 0,
+        "self_gen_sets": 0,
+        "self_gen_closes": 0,
+        "notes": "",
+        "created_by": "eaf29abb-3143-407e-b2b0-d0129208e7ce",
+        "updated_at": "2026-11-26T04:24:02.820776+00:00",
+        "credit_fails": 0,
+        "cancels": 1,
+        "no_gos": 0
+      },
+      {
         "id": "82ddb87c-87c9-460e-ac8f-e709848351a6",
         "rep_id": "897ea9f2-0b39-4304-8e54-285b5ebd6684",
         "market_id": "2ae2b967-22c5-4614-891e-69353f54363f",
@@ -25673,6 +25849,28 @@
         "updated_at": "2026-07-04T16:02:21.689985+00:00",
         "credit_fails": 0,
         "cancels": 0,
+        "no_gos": 0
+      },
+      {
+        "id": "8c9da8f0-4319-4847-a9aa-f7f93601c187",
+        "rep_id": "f259ef26-eb54-4a41-9db1-2d3bef29646a",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f",
+        "entry_date": "2026-11-24",
+        "doors_knocked": 197,
+        "convos_had": 44,
+        "sets_set": 1,
+        "appts_ran": 0,
+        "appts_closed": 0,
+        "cads": 0,
+        "closes": 0,
+        "revenue": 0,
+        "self_gen_sets": 0,
+        "self_gen_closes": 0,
+        "notes": "",
+        "created_by": "eaf29abb-3143-407e-b2b0-d0129208e7ce",
+        "updated_at": "2026-11-25T04:30:06.739656+00:00",
+        "credit_fails": 0,
+        "cancels": 1,
         "no_gos": 0
       },
       {
@@ -28310,7 +28508,7 @@
         "self_gen_closes": 0,
         "notes": "",
         "created_by": "eaf29abb-3143-407e-b2b0-d0129208e7ce",
-        "updated_at": "2026-11-23T04:26:46.151635+00:00",
+        "updated_at": "2026-11-23T19:10:09.333468+00:00",
         "credit_fails": 0,
         "cancels": 0,
         "no_gos": 0
@@ -29612,6 +29810,28 @@
         "credit_fails": 0,
         "cancels": 0,
         "no_gos": 0
+      },
+      {
+        "id": "a74d312e-73ab-4ee2-900c-a07988cd53b2",
+        "rep_id": "05743aee-fbfc-4c4c-9b50-280c370aa2f9",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f",
+        "entry_date": "2026-11-24",
+        "doors_knocked": 91,
+        "convos_had": 30,
+        "sets_set": 0,
+        "appts_ran": 2,
+        "appts_closed": 0,
+        "cads": 1,
+        "closes": 0,
+        "revenue": 0,
+        "self_gen_sets": 0,
+        "self_gen_closes": 0,
+        "notes": "",
+        "created_by": "eaf29abb-3143-407e-b2b0-d0129208e7ce",
+        "updated_at": "2026-11-25T04:30:24.384714+00:00",
+        "credit_fails": 0,
+        "cancels": 5,
+        "no_gos": 2
       },
       {
         "id": "a7539c08-f520-4970-a060-9d24442b6a2b",
@@ -31790,6 +32010,28 @@
         "credit_fails": 0,
         "cancels": 0,
         "no_gos": 1
+      },
+      {
+        "id": "b71a5d06-b6e2-4b9c-9cb9-3bd4f199abfc",
+        "rep_id": "897ea9f2-0b39-4304-8e54-285b5ebd6684",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f",
+        "entry_date": "2026-11-24",
+        "doors_knocked": 0,
+        "convos_had": 0,
+        "sets_set": 0,
+        "appts_ran": 0,
+        "appts_closed": 0,
+        "cads": 0,
+        "closes": 0,
+        "revenue": 0,
+        "self_gen_sets": 0,
+        "self_gen_closes": 0,
+        "notes": "",
+        "created_by": "eaf29abb-3143-407e-b2b0-d0129208e7ce",
+        "updated_at": "2026-11-25T04:29:51.169673+00:00",
+        "credit_fails": 0,
+        "cancels": 0,
+        "no_gos": 0
       },
       {
         "id": "b7438dfd-2231-4625-b253-9ef2b4ccf4e9",
@@ -34894,6 +35136,28 @@
         "no_gos": 0
       },
       {
+        "id": "cbd98c84-c2bb-4e2f-a81e-5c9aca984ca0",
+        "rep_id": "058bc783-b70f-4223-9161-97222d937215",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f",
+        "entry_date": "2026-11-23",
+        "doors_knocked": 146,
+        "convos_had": 41,
+        "sets_set": 2,
+        "appts_ran": 0,
+        "appts_closed": 0,
+        "cads": 1,
+        "closes": 0,
+        "revenue": 0,
+        "self_gen_sets": 0,
+        "self_gen_closes": 0,
+        "notes": "",
+        "created_by": "eaf29abb-3143-407e-b2b0-d0129208e7ce",
+        "updated_at": "2026-11-24T04:26:09.619195+00:00",
+        "credit_fails": 0,
+        "cancels": 1,
+        "no_gos": 0
+      },
+      {
         "id": "cbdaaae5-cf69-40a8-8b30-3c1746df9ead",
         "rep_id": "897ea9f2-0b39-4304-8e54-285b5ebd6684",
         "market_id": "2ae2b967-22c5-4614-891e-69353f54363f",
@@ -35747,6 +36011,28 @@
         "notes": "",
         "created_by": null,
         "updated_at": "2026-07-10T16:19:19.384193+00:00",
+        "credit_fails": 0,
+        "cancels": 0,
+        "no_gos": 0
+      },
+      {
+        "id": "d055b620-e315-481b-a680-6819240df9d7",
+        "rep_id": "f92df1b8-8bd4-467b-8007-f88aeb15afb3",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f",
+        "entry_date": "2026-11-24",
+        "doors_knocked": 0,
+        "convos_had": 0,
+        "sets_set": 0,
+        "appts_ran": 0,
+        "appts_closed": 0,
+        "cads": 0,
+        "closes": 0,
+        "revenue": 0,
+        "self_gen_sets": 0,
+        "self_gen_closes": 0,
+        "notes": "",
+        "created_by": "eaf29abb-3143-407e-b2b0-d0129208e7ce",
+        "updated_at": "2026-11-25T04:30:23.339379+00:00",
         "credit_fails": 0,
         "cancels": 0,
         "no_gos": 0
@@ -38238,6 +38524,28 @@
         "no_gos": 0
       },
       {
+        "id": "dd0a4de4-9b71-47ea-b492-884699e37281",
+        "rep_id": "b748bb13-d855-4c90-9fe7-81c3a3775f21",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f",
+        "entry_date": "2026-11-25",
+        "doors_knocked": 0,
+        "convos_had": 0,
+        "sets_set": 0,
+        "appts_ran": 2,
+        "appts_closed": 0,
+        "cads": 0,
+        "closes": 0,
+        "revenue": 0,
+        "self_gen_sets": 0,
+        "self_gen_closes": 0,
+        "notes": "",
+        "created_by": "eaf29abb-3143-407e-b2b0-d0129208e7ce",
+        "updated_at": "2026-11-26T04:24:15.217667+00:00",
+        "credit_fails": 0,
+        "cancels": 2,
+        "no_gos": 2
+      },
+      {
         "id": "dd1c9455-1195-4676-8f18-869b10e36de1",
         "rep_id": "f92df1b8-8bd4-467b-8007-f88aeb15afb3",
         "market_id": "2ae2b967-22c5-4614-891e-69353f54363f",
@@ -39316,6 +39624,28 @@
         "no_gos": 0
       },
       {
+        "id": "e3852b6d-462b-4934-836d-b61abea308dc",
+        "rep_id": "c60edbcc-e95e-4bd1-b445-5c3374d3ee66",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f",
+        "entry_date": "2026-11-24",
+        "doors_knocked": 88,
+        "convos_had": 26,
+        "sets_set": 0,
+        "appts_ran": 0,
+        "appts_closed": 0,
+        "cads": 0,
+        "closes": 0,
+        "revenue": 0,
+        "self_gen_sets": 0,
+        "self_gen_closes": 0,
+        "notes": "",
+        "created_by": "eaf29abb-3143-407e-b2b0-d0129208e7ce",
+        "updated_at": "2026-11-25T04:29:51.5744+00:00",
+        "credit_fails": 0,
+        "cancels": 2,
+        "no_gos": 0
+      },
+      {
         "id": "e3872fca-083b-432f-a5a9-8074088e7132",
         "rep_id": "6909a84c-bb88-4d0d-a6d1-ad5b1a0864b4",
         "market_id": "c5a9bde9-311f-467b-a700-786c6eed4199",
@@ -40062,6 +40392,28 @@
         "credit_fails": 0,
         "cancels": 1,
         "no_gos": 1
+      },
+      {
+        "id": "e7cedffe-abc0-4d1e-a97e-23c6a279c4eb",
+        "rep_id": "f259ef26-eb54-4a41-9db1-2d3bef29646a",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f",
+        "entry_date": "2026-11-25",
+        "doors_knocked": 0,
+        "convos_had": 0,
+        "sets_set": 0,
+        "appts_ran": 0,
+        "appts_closed": 0,
+        "cads": 0,
+        "closes": 0,
+        "revenue": 0,
+        "self_gen_sets": 0,
+        "self_gen_closes": 0,
+        "notes": "",
+        "created_by": "eaf29abb-3143-407e-b2b0-d0129208e7ce",
+        "updated_at": "2026-11-26T04:24:04.920724+00:00",
+        "credit_fails": 0,
+        "cancels": 1,
+        "no_gos": 0
       },
       {
         "id": "e7e837d5-c9a6-48d7-b35d-369473400968",
@@ -44627,6 +44979,19 @@
         "created_at": "2026-06-30T15:12:12.229189+00:00"
       },
       {
+        "id": "49d73335-81f0-4bbf-9fa9-f9002a14105c",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f",
+        "closer_id": "05743aee-fbfc-4c4c-9b50-280c370aa2f9",
+        "knocker_id": "c60edbcc-e95e-4bd1-b445-5c3374d3ee66",
+        "attribution": "knocker",
+        "sale_date": "2026-11-22",
+        "amount": 25000,
+        "cancelled_at": null,
+        "notes": null,
+        "created_by": "eaf29abb-3143-407e-b2b0-d0129208e7ce",
+        "created_at": "2026-11-23T19:09:58.930135+00:00"
+      },
+      {
         "id": "4cb4eb15-9d4a-48b9-a8e3-84b98d219d8b",
         "market_id": "c5a9bde9-311f-467b-a700-786c6eed4199",
         "closer_id": "784a22a0-1433-433d-bf65-4c3c25f42860",
@@ -45821,6 +46186,19 @@
         "notes": null,
         "created_by": "eaf29abb-3143-407e-b2b0-d0129208e7ce",
         "created_at": "2026-11-11T04:26:48.704044+00:00"
+      },
+      {
+        "id": "f2c96144-bcff-49cb-b896-4734405e0f40",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f",
+        "closer_id": "b748bb13-d855-4c90-9fe7-81c3a3775f21",
+        "knocker_id": "058bc783-b70f-4223-9161-97222d937215",
+        "attribution": "knocker",
+        "sale_date": "2026-11-24",
+        "amount": 29484,
+        "cancelled_at": null,
+        "notes": null,
+        "created_by": "eaf29abb-3143-407e-b2b0-d0129208e7ce",
+        "created_at": "2026-11-25T04:30:38.476013+00:00"
       },
       {
         "id": "f6f13f25-856f-4cfb-95e8-a820d9781925",
@@ -64868,6 +65246,146 @@
         "ts": "2026-11-23T04:26:32.876434+00:00",
         "actor_email": "aaronandrewconsulting@gmail.com",
         "message": "KPIs saved for Savanna Shaffner (2026-11-22)",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f"
+      },
+      {
+        "id": 2704,
+        "ts": "2026-11-23T19:09:59.104634+00:00",
+        "actor_email": "aaronandrewconsulting@gmail.com",
+        "message": "Sale logged for Ricardo Nunez ($25,000)",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f"
+      },
+      {
+        "id": 2705,
+        "ts": "2026-11-23T19:10:09.535462+00:00",
+        "actor_email": "aaronandrewconsulting@gmail.com",
+        "message": "KPIs saved for Ricardo Nunez (2026-11-22)",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f"
+      },
+      {
+        "id": 2706,
+        "ts": "2026-11-24T04:26:09.922598+00:00",
+        "actor_email": "aaronandrewconsulting@gmail.com",
+        "message": "KPIs saved for Larkin Sawyer (2026-11-23)",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f"
+      },
+      {
+        "id": 2707,
+        "ts": "2026-11-24T04:26:10.300877+00:00",
+        "actor_email": "aaronandrewconsulting@gmail.com",
+        "message": "KPIs saved for Will Wright (2026-11-23)",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f"
+      },
+      {
+        "id": 2708,
+        "ts": "2026-11-24T04:26:10.583716+00:00",
+        "actor_email": "aaronandrewconsulting@gmail.com",
+        "message": "KPIs saved for Savanna Shaffner (2026-11-23)",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f"
+      },
+      {
+        "id": 2709,
+        "ts": "2026-11-24T04:26:23.445359+00:00",
+        "actor_email": "aaronandrewconsulting@gmail.com",
+        "message": "KPIs saved for Anthony Troester (2026-11-23)",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f"
+      },
+      {
+        "id": 2710,
+        "ts": "2026-11-24T04:26:23.464948+00:00",
+        "actor_email": "aaronandrewconsulting@gmail.com",
+        "message": "KPIs saved for Aaron Andrew (2026-11-23)",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f"
+      },
+      {
+        "id": 2711,
+        "ts": "2026-11-24T04:26:39.079503+00:00",
+        "actor_email": "aaronandrewconsulting@gmail.com",
+        "message": "KPIs saved for Ricardo Nunez (2026-11-23)",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f"
+      },
+      {
+        "id": 2712,
+        "ts": "2026-11-25T04:29:51.325884+00:00",
+        "actor_email": "aaronandrewconsulting@gmail.com",
+        "message": "KPIs saved for Larkin Sawyer (2026-11-24)",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f"
+      },
+      {
+        "id": 2713,
+        "ts": "2026-11-25T04:29:51.569051+00:00",
+        "actor_email": "aaronandrewconsulting@gmail.com",
+        "message": "KPIs saved for Jared Chadburn (2026-11-24)",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f"
+      },
+      {
+        "id": 2714,
+        "ts": "2026-11-25T04:29:51.69192+00:00",
+        "actor_email": "aaronandrewconsulting@gmail.com",
+        "message": "KPIs saved for Will Wright (2026-11-24)",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f"
+      },
+      {
+        "id": 2715,
+        "ts": "2026-11-25T04:30:06.857603+00:00",
+        "actor_email": "aaronandrewconsulting@gmail.com",
+        "message": "KPIs saved for Savanna Shaffner (2026-11-24)",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f"
+      },
+      {
+        "id": 2716,
+        "ts": "2026-11-25T04:30:23.45123+00:00",
+        "actor_email": "aaronandrewconsulting@gmail.com",
+        "message": "KPIs saved for Aaron Andrew (2026-11-24)",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f"
+      },
+      {
+        "id": 2717,
+        "ts": "2026-11-25T04:30:24.043007+00:00",
+        "actor_email": "aaronandrewconsulting@gmail.com",
+        "message": "KPIs saved for Anthony Troester (2026-11-24)",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f"
+      },
+      {
+        "id": 2718,
+        "ts": "2026-11-25T04:30:24.617643+00:00",
+        "actor_email": "aaronandrewconsulting@gmail.com",
+        "message": "KPIs saved for Ricardo Nunez (2026-11-24)",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f"
+      },
+      {
+        "id": 2719,
+        "ts": "2026-11-25T04:30:38.633605+00:00",
+        "actor_email": "aaronandrewconsulting@gmail.com",
+        "message": "Sale logged for Anthony Troester ($29,484)",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f"
+      },
+      {
+        "id": 2720,
+        "ts": "2026-11-25T04:30:45.346119+00:00",
+        "actor_email": "aaronandrewconsulting@gmail.com",
+        "message": "KPIs saved for Anthony Troester (2026-11-24)",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f"
+      },
+      {
+        "id": 2721,
+        "ts": "2026-11-26T04:24:03.090041+00:00",
+        "actor_email": "aaronandrewconsulting@gmail.com",
+        "message": "KPIs saved for Larkin Sawyer (2026-11-25)",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f"
+      },
+      {
+        "id": 2722,
+        "ts": "2026-11-26T04:24:05.057258+00:00",
+        "actor_email": "aaronandrewconsulting@gmail.com",
+        "message": "KPIs saved for Savanna Shaffner (2026-11-25)",
+        "market_id": "2ae2b967-22c5-4614-891e-69353f54363f"
+      },
+      {
+        "id": 2723,
+        "ts": "2026-11-26T04:24:15.345265+00:00",
+        "actor_email": "aaronandrewconsulting@gmail.com",
+        "message": "KPIs saved for Anthony Troester (2026-11-25)",
         "market_id": "2ae2b967-22c5-4614-891e-69353f54363f"
       }
     ]
